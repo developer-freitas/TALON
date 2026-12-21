@@ -447,8 +447,8 @@ bun run dev             # http://localhost:3000
 
 Projeto desenvolvido como Trabalho de Conclusão de Curso.
 
-- **Firmware e hardware:** Joshua ([@Joshua-likesjs](https://github.com/Joshua-likesjs))
-- **Plataforma web:** equipe TALON — [github.com/Joshua-likesjs/TALON](https://github.com/Joshua-likesjs/TALON)
+- **Firmware e hardware:** Joshua ([@developer-freitas](https://github.com/developer-freitas))
+- **Plataforma web:** equipe TALON — [github.com/developer-freitas/TALON](https://github.com/developer-freitas/TALON)
 
 Distribuído sob a licença MIT. Consulte `LICENSE` para detalhes.
 
