@@ -217,19 +217,19 @@ O detalhe `timestamp/.sv` é importante: em vez de confiar no relógio do ESP32 
 
 ### 4.4 Configuração do sketch
 
-Estes são os valores usados no protótipo (animal de teste `tatu02`). Para reproduzir o colar, basta ajustar este bloco — o resto do código não muda:
+Bloco de configuração do sketch (animal de teste `tatu02`). Os valores reais ficam fora do repositório — para reproduzir o colar, preencha com as suas credenciais:
 
 ```cpp
-#define FIREBASE_HOST "talon-tcc-project-default-rtdb.firebaseio.com"
-#define FIREBASE_AUTH "5DOooaFIE3iSc9iQpEYZnInPu9eQP0USIM24c3df"
-#define WIFI_SSID "J.Ga"
-#define WIFI_PASSWORD "JJGS4049"
+#define FIREBASE_HOST "seu-projeto.firebaseio.com"
+#define FIREBASE_AUTH "seu-token"
+#define WIFI_SSID "sua-rede"
+#define WIFI_PASSWORD "sua-senha"
 
 const char apn[]      = "claro.com.br";   // APN da Claro
 const char gprsUser[] = "claro";
 const char gprsPass[] = "claro";
 
-String uidUsuario  = "LDL9qmv3noQgMnGHWkOrQqGIJjw2";  // dono do timer no Firebase
+String uidUsuario  = "seu-uid";  // dono do timer no Firebase
 String nomeAnimal  = "tatu02";                        // nó do animal em /animaisVPJS
 bool isUmaHora     = false;                           // fallback do intervalo: 36 s
 long long intervaloEnvio = 15;                        // valor inicial, em segundos
@@ -252,7 +252,7 @@ Na T-SIM7000G o LED aciona em nível baixo (LOW = aceso), por isso os eventos le
 ### 5.1 Estrutura do banco
 
 ```
-talon-tcc-project-default-rtdb
+seu-projeto
 ├── animaisVPJS
 │   └── tatu02                          ← um nó por animal (nome configurável no sketch)
 │       ├── latitude:   -23.550520      ← último fix do GPS
@@ -261,7 +261,7 @@ talon-tcc-project-default-rtdb
 │       └── timestamp:  1745…           ← horário gravado pelo SERVIDOR Google (.sv)
 │
 └── usuarios
-    └── LDL9qmv3noQgMnGHWkOrQqGIJjw2    ← usuário dono do colar (UID do Firebase Auth)
+    └── <uid-do-usuario>    ← usuário dono do colar (UID do Firebase Auth)
         └── timerVPJS
             └── durationVPJS: 15         ← intervalo de envio, em segundos
 ```
@@ -378,7 +378,7 @@ DATABASE_URL="file:./db/custom.db"
 
 NEXT_PUBLIC_FIREBASE_API_KEY=…
 NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=…
-NEXT_PUBLIC_FIREBASE_DATABASE_URL=https://talon-tcc-project-default-rtdb.firebaseio.com
+NEXT_PUBLIC_FIREBASE_DATABASE_URL=https://seu-projeto.firebaseio.com
 NEXT_PUBLIC_FIREBASE_PROJECT_ID=talon-tcc-project
 NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET=…
 NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=…
